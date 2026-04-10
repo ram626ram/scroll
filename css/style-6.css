@@ -1,0 +1,59 @@
+.header{
+    position: absolute;
+    top: 0;
+    left: 0;
+    right: 0;
+    max-width: 100%;
+    color: white;
+    background-color: #402d44;
+    height: 100px;
+    animation-name: fade;
+    animation-duration: auto;
+    animation-timeline: scroll(root block);
+    animation-range: 100vh 100%;
+}
+
+@keyframes fade{
+    0%{
+        opacity: 0;
+        position: fixed;
+    }
+    20%, 100%{
+        opacity: 1;
+        position: fixed;
+    }
+}
+
+main{
+    margin-top: 100px;
+    min-height: 500vh;
+    display: grid;
+    background-color: #F8F8F8;
+    display: grid;
+    grid-template-rows: repeat(3,1fr);
+}
+
+section{
+    view-timeline-name: --section-timeline;
+    view-timeline-axis: y;
+}
+section h2 {
+    animation: bright ;
+    animation-timeline: --section-timeline; 
+    animation-range: entry 0% cover 50%; 
+}
+
+@keyframes bright {
+    0% {
+        opacity: 0.3;
+        color: #ffffff;
+    }
+    50% {
+        opacity: 1;
+        color: #9bff58;
+    }
+    100% {
+        opacity: 0.3;
+        color: #ffffff;
+    }
+}
